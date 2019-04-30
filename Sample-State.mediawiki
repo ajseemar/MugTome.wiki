@@ -5,16 +5,23 @@
         id: 1,
         body: "comments like blueberries",
         authorId: 11,
+        commentable_type: "post",
+        commentable_id: 3
       },
       2: {
         id: 2,
         body: "comments also like blue potatoes",
         authorId: 25,
+        commentable_type: "comment",
+        commentable_id: 2
+ 
       },
       3: {
         id: 3,
         body: "comments are more like fruit",
         authorId: 11,
+        commentable_type: "photo",
+        commentable_id: 7
       }
     },
     posts: {
@@ -63,39 +70,20 @@
     },
     likes: {
       1: {
-        authorId: 17
+        authorId: 17,
+        likeable_type: "comment",
+        likeable_id: 2
       },
       2: {
-        authorId: 2
+        authorId: 2,
+        likeable_type: "post",
+        likeable_id: 3
+      },
+      3: {
+        authorId: 2,
+        likeable_type: "photo",
+        likeable_id: 3
       }
-    },
-    postLikes: {
-      10: {
-        likerId: 27,
-        postId: 1,
-      },
-      11: {
-        likerId: 15,
-        postId: 3,
-      },
-      12: {
-        likerId: 35,
-        postId: 2,
-      },
-    },
-    commentLikes: {
-      10: {
-        likerId: 11,
-        commentId: 1,
-      },
-      11: {
-        likerId: 25,
-        commentId: 1,
-      },
-      12: {
-        likerId: 25,
-        commentId: 3,
-      },
     }
   },
   ui: {
@@ -104,7 +92,8 @@
   errors: {
     login: ["Incorrect username/password combination"],
     commentForm: ["Comment body cannot be blank"],
-    postForm: ["Post body cannot be blank"]
+    postForm: ["Post body cannot be blank"],
+    signup: ["First Name field cannot be blank", "Email is already taken"]
   },
   session: { currentUserId: 25 }
 }
