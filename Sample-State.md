@@ -50,13 +50,19 @@
         id: 11,
         username: "blue_macaw",
         authoredCommentIds: [1, 3],
-        authoredPostIds: [3, 5]        
+        authoredPostIds: [3, 5],
+        authoredPictureIds: [1, 2, 3],
+        authoredAlbumIds: [7, 23, 15],
+        authoredLikeIds: [7, 4]
       },
       25: {
         id: 25,
         username: "blue_toucan",
         authoredCommentIds: [2],
-        authoredPostIds: [3, 5]
+        authoredPostIds: [3, 5],
+        authoredPictureIds: [11, 21],
+        authoredAlbumIds: [7],
+        authoredLikeIds: [4]
       }
     },
     friends: {
@@ -84,6 +90,24 @@
         authorId: 2,
         likeable_type: "picture",
         likeable_id: 3
+      }
+    },
+    pictures: {
+      7: {
+        userId: 17,
+        albumId: 2
+      },
+      8: {
+        userId: 3,
+        albumId: 4
+      }
+    },
+    albums: {
+      1: {
+        userId: 17
+      },
+      2: {
+        userId: 3
       }
     }
   },
