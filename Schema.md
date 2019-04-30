@@ -17,6 +17,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
+| pending     | boolean   | not null              |
 | user_id     | integer   | not null, indexed     |
 | friend_id   | integer   | not null, indexed     |
 * user_id references users
