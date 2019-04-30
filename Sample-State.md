@@ -1,3 +1,4 @@
+```javascript
 {
   entities: {
     comments: {
@@ -20,7 +21,7 @@
         id: 3,
         body: "comments are more like fruit",
         authorId: 11,
-        commentable_type: "photo",
+        commentable_type: "picture",
         commentable_id: 7
       }
     },
@@ -81,7 +82,7 @@
       },
       3: {
         authorId: 2,
-        likeable_type: "photo",
+        likeable_type: "picture",
         likeable_id: 3
       }
     }
