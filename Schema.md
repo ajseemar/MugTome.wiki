@@ -55,3 +55,20 @@
 * index on user_id
 * index likeable_type -> polymorphic so it can belong to posts, comments, and photos 
 * index likeable_id -> polymorphic so it can belong to posts, comments, and photos
+## `pictures`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, indexed     |
+| album_id    | integer   | not null, indexex     |
+* user_id references users
+* index on user_id
+* album_id references albums
+* index on album_id
+## `albums`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, indexed     |
+* user_id references users
+* index on user_id
